@@ -9,3 +9,6 @@
 静态产物包含依赖代码，实际许可证以对应依赖发布包为准。npm audit --omit=dev检查结果见reports/dependency-audit.json；该结果不等于全面安全审计。
 
 插件不在运行时从第三方CDN加载解析库，不配置模型API，不接分析上报服务。
+
+## Unicode Unihan 15.1
+© 2023 Unicode, Inc. Modified kMandarin first-reading data grouped by tone-free syllables; ü represented by v. See licenses/Unicode-LICENSE.txt.

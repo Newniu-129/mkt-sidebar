@@ -1,5 +1,3 @@
-# 线索-商机-TOP数据统计 v0.9
-
-GitHub Pages 发布包。解压，将根目录中的 index.html、完整 assets 文件夹、version.json 和其余发布文件上传到现有 Pages 发布目录。保留 .nojekyll 与 licenses。提交后等待部署完成，重新打开飞书边栏并确认界面显示 v0.9（内部版本 0.9.0），再执行“信息匹配”。
-
-本包仅静态程序与依赖，不包含 Excel、测试数据、诊断日志或源码测试案例。业务数据在浏览器内处理，不调用外部 AI。建议先在飞书测试表验收。
+# 线索-商机-TOP数据统计 v1.0 · A04
+解压后，将 index.html、完整 assets 文件夹、version.json、licenses 文件夹、THIRD_PARTY_NOTICES.md、.nojekyll 及本说明上传至现有 GitHub Pages 发布目录。将旧 index.html 替换为新文件；不必为了更新而删除旧哈希资源或仓库其他文件。保留 .nojekyll。部署完成后重新打开飞书边栏，确认显示 v1.0 · A04；先用备份测试表执行信息匹配、核对商机/已确认关系及人工数据，再用于正式表。
+本包仅静态程序及依赖，无业务 Excel、验收 ID 列表、测试数据或诊断日志。Excel 解析及 A04 匹配在浏览器内离线完成；数据读写限于飞书 SDK。
